@@ -28,20 +28,20 @@ Use a single slim horizontal bar across the site (`max-w-[1440px]` centered, `gr
   - **Twitter / X:** `https://x.com/marcuszou`
 
 ### 2. Landing-Page-Only Inline Contact Section (`#contact`)
-Render this two-column section **only on the landing page** (`/`), positioned **immediately above the footer bar**:
+Render this **50:50 two-column section** (`grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto`) **only on the landing page** (`/`), positioned **immediately above the footer bar**. **Both** the Contact Form card and the Google Maps container must be **square-shaped** (`aspect-square`):
 
-- **Left column — Contact Form:**
+- **Left column — Contact Form Card (`aspect-square`):**
   - Fields: `Name` (required), `Email` (required), `Message` (required textarea), `Send Message` submit button.
   - Provide clean inline confirmation feedback on submit (or wire to the project's email/API endpoint when configured).
-- **Right column — Google Maps Embed (Calgary):**
-  - Responsive rounded iframe centered on Calgary, Alberta, Canada:
+- **Right column — Google Maps Embed Card (`aspect-square`, Calgary):**
+  - Rounded iframe centered on Calgary, Alberta, Canada filling the square card:
     ```html
     <iframe
       title="Alfazen location map — Calgary, AB"
       src="https://maps.google.com/maps?q=Calgary,+AB,+Canada&t=&z=11&ie=UTF8&iwloc=&output=embed"
       loading="lazy"
       referrerPolicy="no-referrer-when-downgrade"
-      className="h-full min-h-[260px] w-full border-0"
+      className="h-full w-full border-0"
     />
     ```
 
