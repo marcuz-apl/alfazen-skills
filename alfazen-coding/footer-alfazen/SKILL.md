@@ -28,13 +28,13 @@ Use a single slim horizontal bar across the site (`max-w-[1440px]` centered, `gr
   - **Twitter / X:** `https://x.com/marcuszou`
 
 ### 2. Landing-Page-Only Inline Contact Section (`#contact`)
-Render this **full-page-width 50:50 two-column section** (`grid-cols-1 md:grid-cols-2 gap-6 w-full` — spanning the full landing page content container width with **no** narrower `max-w-*` override) **only on the landing page** (`/`), positioned **immediately above the footer bar**. **Both** the Contact Form card and the Google Maps container must be **square-shaped** (`aspect-square`):
+Render this **full-page-width 50:50 two-column section** (`grid-cols-1 md:grid-cols-2 gap-6 w-full` — spanning the full landing page content container width with **no** narrower `max-w-*` override) **only on the landing page** (`/`), positioned **immediately above the footer bar**. **Both** the Contact Form card and the Google Maps container must share the same **4:3 aspect ratio** (`aspect-[4/3]`):
 
-- **Left column — Contact Form Card (`aspect-square`):**
+- **Left column — Contact Form Card (`aspect-[4/3]`):**
   - Fields: `Name` (required), `Email` (required), `Message` (required textarea), `Send Message` submit button.
   - Provide clean inline confirmation feedback on submit (or wire to the project's email/API endpoint when configured).
-- **Right column — Google Maps Embed Card (`aspect-square`, Calgary):**
-  - Rounded iframe centered on Calgary, Alberta, Canada filling the square card:
+- **Right column — Google Maps Embed Card (`aspect-[4/3]`, Calgary):**
+  - Rounded iframe centered on Calgary, Alberta, Canada filling the 4:3 card:
     ```html
     <iframe
       title="Alfazen location map — Calgary, AB"
