@@ -28,7 +28,7 @@ Use a single slim horizontal bar across the site (`max-w-[1440px]` centered, `gr
   - **Twitter / X:** `https://x.com/marcuszou`
 
 ### 2. Landing-Page-Only Inline Contact Section (`#contact`)
-Render this **50:50 two-column section** (`grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto`) **only on the landing page** (`/`), positioned **immediately above the footer bar**. **Both** the Contact Form card and the Google Maps container must be **square-shaped** (`aspect-square`):
+Render this **full-page-width 50:50 two-column section** (`grid-cols-1 md:grid-cols-2 gap-6 w-full` — spanning the full landing page content container width with **no** narrower `max-w-*` override) **only on the landing page** (`/`), positioned **immediately above the footer bar**. **Both** the Contact Form card and the Google Maps container must be **square-shaped** (`aspect-square`):
 
 - **Left column — Contact Form Card (`aspect-square`):**
   - Fields: `Name` (required), `Email` (required), `Message` (required textarea), `Send Message` submit button.
