@@ -45,8 +45,8 @@ Render this two-column section **only on the landing page** (`/`), positioned **
     />
     ```
 
-### 3. Styling & Accessibility
+### 3. Height, Styling & Accessibility
+- Keep the footer bar at the exact compact single-row height (`py-4`, icon buttons `h-7 w-7`, total desktop height ~60–64 px).
 - Support both light and dark themes cleanly with high-contrast borders and text.
-- Keep the footer bar slim (`py-4`, icon buttons `h-7 w-7` or `h-8 w-8`).
 - Use zero extra dependencies (reuse existing icon library such as `lucide-react`).
 - Do not render the `#contact` form + map section on interior/app/studio routes unless explicitly requested.
