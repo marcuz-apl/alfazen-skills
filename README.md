@@ -9,7 +9,7 @@ Reusable Agent Skills collection organized into specialized domain bundles for A
 | **Code Efficiency & Architecture** | [`ponytail`](./alfazen-coding/ponytail), [`versioning-verbu`](./alfazen-coding/versioning-verbu), [`versioning-classic`](./alfazen-coding/versioning-classic), [`versioning-prefix`](./alfazen-coding/versioning-prefix), [`handoff`](./alfazen-coding/handoff) | Anti-bloat Decision Ladder, version and build identifiers, and project checkpoints |
 | **Engineering Methodology** | [`test-driven-development`](./alfazen-coding/test-driven-development), [`systematic-debugging`](./alfazen-coding/systematic-debugging), [`writing-plans`](./alfazen-coding/writing-plans), [`executing-plans`](./alfazen-coding/executing-plans), [`subagent-driven-development`](./alfazen-coding/subagent-driven-development), [`brainstorming`](./alfazen-coding/brainstorming) | Red-Green-Refactor TDD, root-cause isolation, plan execution, and subagent orchestration |
 | **Quality & Review** | [`requesting-code-review`](./alfazen-coding/requesting-code-review), [`receiving-code-review`](./alfazen-coding/receiving-code-review), [`verification-before-completion`](./alfazen-coding/verification-before-completion) | Subagent review dispatch, technical feedback verification, and evidence checks |
-| **Frontend, UX & Design** | [`ui-ux-pro-max`](./alfazen-coding/ui-ux-pro-max), [`impeccable`](./alfazen-coding/impeccable), [`apple-design`](./alfazen-coding/apple-design), [`figma`](./alfazen-coding/figma), [`footer-alfazen`](./alfazen-coding/footer-alfazen) | UI/UX intelligence database, design critique, Apple HIG review, Figma token extraction, and Alfazen footer standard |
+| **Frontend, UX & Design** | [`ui-ux-pro-max`](./alfazen-coding/ui-ux-pro-max), [`impeccable`](./alfazen-coding/impeccable), [`apple-design`](./alfazen-coding/apple-design), [`figma`](./alfazen-coding/figma), [`footer-az`](./alfazen-coding/footer-az), [`devkit-az`](./alfazen-coding/devkit-az) | UI/UX intelligence database, design critique, Apple HIG review, Figma token extraction, Alfazen footer, and full-stack app shell |
 | **Testing & Tooling** | [`playwright`](./alfazen-coding/playwright), [`github`](./alfazen-coding/github) | Headless browser testing, GitHub CLI automation, and CI/CD Actions debugging |
 | **Generative Media** | [`character`](./alfazen-media/character), [`hyperframes`](./alfazen-media/hyperframes), [`remotion`](./alfazen-media/remotion), [`sequence`](./alfazen-media/sequence) | Programmatic React video, motion shaders, character design, and scene sequencing |
 
@@ -17,7 +17,7 @@ Reusable Agent Skills collection organized into specialized domain bundles for A
 
 ## Skill Bundles
 
-### 1. [`alfazen-coding`](./alfazen-coding) (22 Skills)
+### 1. [`alfazen-coding`](./alfazen-coding) (23 Skills)
 
 Workflows for software engineering, testing, git versioning, code reviews, and UI/UX design:
 
@@ -31,7 +31,8 @@ Workflows for software engineering, testing, git versioning, code reviews, and U
 | [`brainstorming`](./alfazen-coding/brainstorming) | Explores intent, requirements, and design before creative or implementation work |
 | [`executing-plans`](./alfazen-coding/executing-plans) | Executes implementation plans in separate sessions with review checkpoints |
 | [`figma`](./alfazen-coding/figma) | Figma REST API integration, design tokens, and SVG asset synchronization |
-| [`footer-alfazen`](./alfazen-coding/footer-alfazen) | Standard compact one-row Alfazen footer bar, Contact Form + Calgary Google Maps section, and social links |
+| [`devkit-az`](./alfazen-coding/devkit-az) | Full-stack Alfazen app shell (2 Header types, Hero, Contact/Map/Newsletter, 5-link Footer, `/admin`) |
+| [`footer-az`](./alfazen-coding/footer-az) | Standard compact one-row Alfazen footer bar, Contact Form + Calgary Google Maps section, and social links |
 | [`github`](./alfazen-coding/github) | GitHub CLI workflows, PR management, and GitHub Actions CI/CD debugging |
 | [`handoff`](./alfazen-coding/handoff) | Root `HANDOFF.md` for explicit checkpoints, milestones, and safe resumption |
 | [`impeccable`](./alfazen-coding/impeccable) | Comprehensive design critique, UX/UI polish, styling, and design systems |
@@ -133,7 +134,8 @@ This repository curates and packages agent skills from the open-source community
   - `versioning-prefix` — Plain `m.n.p` VERSION with a version-only subject prefix and feature patch bumps.
   - `handoff` — Checkpoint and safe project resumption skill (product of Alfazen Inc.).
   - `changelog-curator` — AI-driven architectural changelog synthesis, milestone chronicle curation, and release notes management (product of Alfazen Inc.).
-  - `footer-alfazen` — Standard compact one-row Alfazen footer bar, Contact Form + Calgary Google Maps section, and social links (product of Alfazen Inc.).
+  - `devkit-az` — Full-stack Alfazen app shell standard for Web Apps and Desktop Editions (Headers, Hero, Contact/Newsletter, Footer, `/admin`) (product of Alfazen Inc.).
+  - `footer-az` — Standard compact one-row Alfazen footer bar, Contact Form + Calgary Google Maps section, and social links (product of Alfazen Inc.).
 - **[Apple Design Skill](https://github.com/dickwu/apple-design-skill)** by Dick Wu:
   - `apple-design` — Cross-platform UI/UX design review and audit system grounded in Apple Human Interface Guidelines (HIG).
 - **[Remotion Skills](https://github.com/remotion-dev/skills)** by Remotion Team:

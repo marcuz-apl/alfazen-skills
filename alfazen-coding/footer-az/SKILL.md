@@ -1,9 +1,9 @@
 ---
-name: footer-alfazen
+name: footer-az
 description: Standard compact one-row Alfazen footer bar with Disclaimer/Tribute popups, landing-page inline Contact Form + Calgary Google Maps section, Alfazen Inc. copyright, and exact social links.
 ---
 
-# Alfazen Footer Standard (`footer-alfazen`)
+# Alfazen Footer Standard (`footer-az`)
 
 Apply this standard whenever building or redesigning a web application footer for an Alfazen project.
 
