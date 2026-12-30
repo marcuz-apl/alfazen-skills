@@ -1,5 +1,5 @@
 ---
-name: versioning-alfazen
+name: versioning-verbu
 description: Default versioning protocol for Alfazen projects. Use automatically when establishing, auditing, or managing project versioning, SemVer 2.0.0, and automated Git hooks with the signature connected version+build prefix (e.g. v0.6.0+2609041).
 ---
 

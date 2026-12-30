@@ -6,10 +6,10 @@ Reusable Agent Skills collection organized into specialized domain bundles for A
 
 | Area | Included Skills | Focus & Highlights |
 |---|---|---|
-| **Code Efficiency & Architecture** | [`ponytail`](./alfazen-coding/ponytail), [`versioning-alfazen`](./alfazen-coding/versioning-alfazen), [`versioning-classic`](./alfazen-coding/versioning-classic), [`versioning-prefixed`](./alfazen-coding/versioning-prefixed), [`handoff`](./alfazen-coding/handoff) | Anti-bloat Decision Ladder, version and build identifiers, and project checkpoints |
+| **Code Efficiency & Architecture** | [`ponytail`](./alfazen-coding/ponytail), [`versioning-verbu`](./alfazen-coding/versioning-verbu), [`versioning-classic`](./alfazen-coding/versioning-classic), [`versioning-prefix`](./alfazen-coding/versioning-prefix), [`handoff`](./alfazen-coding/handoff) | Anti-bloat Decision Ladder, version and build identifiers, and project checkpoints |
 | **Engineering Methodology** | [`test-driven-development`](./alfazen-coding/test-driven-development), [`systematic-debugging`](./alfazen-coding/systematic-debugging), [`writing-plans`](./alfazen-coding/writing-plans), [`executing-plans`](./alfazen-coding/executing-plans), [`subagent-driven-development`](./alfazen-coding/subagent-driven-development), [`brainstorming`](./alfazen-coding/brainstorming) | Red-Green-Refactor TDD, root-cause isolation, plan execution, and subagent orchestration |
 | **Quality & Review** | [`requesting-code-review`](./alfazen-coding/requesting-code-review), [`receiving-code-review`](./alfazen-coding/receiving-code-review), [`verification-before-completion`](./alfazen-coding/verification-before-completion) | Subagent review dispatch, technical feedback verification, and evidence checks |
-| **Frontend, UX & Design** | [`ui-ux-pro-max`](./alfazen-coding/ui-ux-pro-max), [`impeccable`](./alfazen-coding/impeccable), [`apple-design`](./alfazen-coding/apple-design), [`figma`](./alfazen-coding/figma) | UI/UX intelligence database, design critique, Apple HIG review, and Figma token extraction |
+| **Frontend, UX & Design** | [`ui-ux-pro-max`](./alfazen-coding/ui-ux-pro-max), [`impeccable`](./alfazen-coding/impeccable), [`apple-design`](./alfazen-coding/apple-design), [`figma`](./alfazen-coding/figma), [`footer-alfazen`](./alfazen-coding/footer-alfazen) | UI/UX intelligence database, design critique, Apple HIG review, Figma token extraction, and Alfazen footer standard |
 | **Testing & Tooling** | [`playwright`](./alfazen-coding/playwright), [`github`](./alfazen-coding/github) | Headless browser testing, GitHub CLI automation, and CI/CD Actions debugging |
 | **Generative Media** | [`character`](./alfazen-media/character), [`hyperframes`](./alfazen-media/hyperframes), [`remotion`](./alfazen-media/remotion), [`sequence`](./alfazen-media/sequence) | Programmatic React video, motion shaders, character design, and scene sequencing |
 
@@ -17,20 +17,21 @@ Reusable Agent Skills collection organized into specialized domain bundles for A
 
 ## Skill Bundles
 
-### 1. [`alfazen-coding`](./alfazen-coding) (21 Skills)
+### 1. [`alfazen-coding`](./alfazen-coding) (22 Skills)
 
 Workflows for software engineering, testing, git versioning, code reviews, and UI/UX design:
 
 | Skill | Description |
 |---|---|
-| [`versioning-alfazen`](./alfazen-coding/versioning-alfazen) | Default Alfazen SemVer 2.0.0 protocol with connected `v{VERSION}+{BUILD}` subject prefix and automated hooks |
+| [`versioning-verbu`](./alfazen-coding/versioning-verbu) | Default Alfazen SemVer 2.0.0 protocol with connected `v{VERSION}+{BUILD}` subject prefix and automated hooks |
 | [`versioning-classic`](./alfazen-coding/versioning-classic) | Strict Conventional Commits standard with SemVer 2.0.0 and `Alfazen-Build:` Git trailers |
-| [`versioning-prefixed`](./alfazen-coding/versioning-prefixed) | Plain `m.n.p` VERSION with `v{VERSION}` commit subject prefix, build trailer, and feature patch bumps |
+| [`versioning-prefix`](./alfazen-coding/versioning-prefix) | Plain `m.n.p` VERSION with `v{VERSION}` commit subject prefix and feature patch bumps |
 | [`changelog-curator`](./alfazen-coding/changelog-curator) | AI-driven architectural changelog synthesis, milestone chronicle curation, and release notes management |
 | [`apple-design`](./alfazen-coding/apple-design) | Cross-platform UI/UX design review and audit grounded in Apple Human Interface Guidelines |
 | [`brainstorming`](./alfazen-coding/brainstorming) | Explores intent, requirements, and design before creative or implementation work |
 | [`executing-plans`](./alfazen-coding/executing-plans) | Executes implementation plans in separate sessions with review checkpoints |
 | [`figma`](./alfazen-coding/figma) | Figma REST API integration, design tokens, and SVG asset synchronization |
+| [`footer-alfazen`](./alfazen-coding/footer-alfazen) | Standard compact one-row Alfazen footer bar, Contact Form + Calgary Google Maps section, and social links |
 | [`github`](./alfazen-coding/github) | GitHub CLI workflows, PR management, and GitHub Actions CI/CD debugging |
 | [`handoff`](./alfazen-coding/handoff) | Root `HANDOFF.md` for explicit checkpoints, milestones, and safe resumption |
 | [`impeccable`](./alfazen-coding/impeccable) | Comprehensive design critique, UX/UI polish, styling, and design systems |
@@ -117,7 +118,7 @@ Copy or symlink any skill directory into your personal agent skill directory:
 For Gemini CLI, you can link directly from your local clone:
 
 ```sh
-gemini skills link ./alfazen-coding/versioning-alfazen --scope user
+gemini skills link ./alfazen-coding/versioning-verbu --scope user
 ```
 
 ---
@@ -127,11 +128,12 @@ gemini skills link ./alfazen-coding/versioning-alfazen --scope user
 This repository curates and packages agent skills from the open-source community and original internal creations:
 
 - **[Alfazen Inc.](https://alfazen.org)**:
-  - `versioning-alfazen` — Default Alfazen SemVer 2.0.0 protocol with connected `v{VERSION}+{BUILD}` subject prefix and automated hooks.
+  - `versioning-verbu` — Default Alfazen SemVer 2.0.0 protocol with connected `v{VERSION}+{BUILD}` subject prefix and automated hooks.
   - `versioning-classic` — Strict Conventional Commits standard with SemVer 2.0.0 and `Alfazen-Build:` Git trailers.
-  - `versioning-prefixed` — Plain `m.n.p` VERSION with a version-only subject prefix, build trailer, and feature patch bumps.
+  - `versioning-prefix` — Plain `m.n.p` VERSION with a version-only subject prefix and feature patch bumps.
   - `handoff` — Checkpoint and safe project resumption skill (product of Alfazen Inc.).
   - `changelog-curator` — AI-driven architectural changelog synthesis, milestone chronicle curation, and release notes management (product of Alfazen Inc.).
+  - `footer-alfazen` — Standard compact one-row Alfazen footer bar, Contact Form + Calgary Google Maps section, and social links (product of Alfazen Inc.).
 - **[Apple Design Skill](https://github.com/dickwu/apple-design-skill)** by Dick Wu:
   - `apple-design` — Cross-platform UI/UX design review and audit system grounded in Apple Human Interface Guidelines (HIG).
 - **[Remotion Skills](https://github.com/remotion-dev/skills)** by Remotion Team:

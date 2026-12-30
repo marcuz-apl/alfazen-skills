@@ -1,5 +1,5 @@
 ---
-name: versioning-prefixed
+name: versioning-prefix
 description: Prefix Git commit subjects with v{VERSION} only, using a plain m.n.p VERSION file. Use when a project wants feature/fix patch bumps and a visible version prefix without any build number or Alfazen-Build trailer.
 ---
 
